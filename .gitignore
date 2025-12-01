@@ -1,0 +1,7 @@
+.vs/
+
+securitylibrary/obj
+securitylibrary/bin
+
+securitypackagetest/obj/
+securitypackagetest/bin/
